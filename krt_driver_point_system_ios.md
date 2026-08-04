@@ -1,6 +1,6 @@
-# KRT Drivers Point System (DPS IOS)
+# KRT Drivers Point System (DPS )
 
-# KRTドライバーズポイントシステム (DPS IOS)
+# KRTドライバーズポイントシステム (DPS )
 
 © L3 Solution Co., Ltd. 2026
 
@@ -8,22 +8,28 @@
 
 ## Description / 説明
 
-DPS (Drivers Point System) is an IOS application that allows drivers to request point withdrawals. The app provides various features to enhance the user experience and streamline the point management process.
+DPS (Drivers Point System) is a mobile application that allows drivers to request point withdrawals. The app provides various features to enhance the user experience and streamline the point management process.
 
-DPS (Drivers Point System) は、ドライバーがポイントの引き出しをリクエストできるようにする IOS アプリケーションです。このアプリは、ユーザーエクスペリエンスを向上させ、ポイント管理プロセスを合理化するためのさまざまな機能を提供します。
+DPS（ドライバーズ・ポイント・システム）は、ドライバーがポイントの出金を申請できるモバイルアプリケーションです。このアプリは、ユーザー体験を向上させ、ポイント管理のプロセスを効率化するためのさまざまな機能を提供しています。
+
 
 ---
 
 ## Version History / バージョン履歴
 
-- `1.2.2` (current stable version / 現在の安定バージョン)
+- `1.3.1` (current stable version / 現在の安定バージョン)
 
 ---
 
 ## Installation / インストール
 
 **Link to install the app / アプリをインストールするためのリンク:**
+iOS
 [https://apps.apple.com/app/driver-point-system/id6758337382](https://apps.apple.com/app/driver-point-system/id6758337382)
+
+Android:
+[http://153.122.194.56/files/flutter_dps_apks/flutter_dps_v1_3_1.apk](http://153.122.194.56/files/flutter_dps_apks/flutter_dps_v1_3_1.apk)
+
 
 ---
 
