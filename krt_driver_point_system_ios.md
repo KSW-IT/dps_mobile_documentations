@@ -17,7 +17,7 @@ DPS（ドライバーズ・ポイント・システム）は、ドライバー�
 
 ## Version History / バージョン履歴
 
-- `1.3.1` (current stable version / 現在の安定バージョン)
+- `1.3.3` (current stable version / 現在の安定バージョン)
 
 ---
 
@@ -28,7 +28,7 @@ iOS
 [https://apps.apple.com/app/driver-point-system/id6758337382](https://apps.apple.com/app/driver-point-system/id6758337382)
 
 Android:
-[http://153.122.194.56/files/flutter_dps_apks/flutter_dps_v1_3_1.apk](http://153.122.194.56/files/flutter_dps_apks/flutter_dps_v1_3_1.apk)
+[http://153.122.194.56/files/flutter_dps_apks/flutter_dps_v1_3_3.apk](http://153.122.194.56/files/flutter_dps_apks/flutter_dps_v1_3_3.apk)
 
 
 ---
@@ -53,8 +53,8 @@ Android:
 - Enter the correct username (registered email ID) and password (e.g., Username: `huidromddev@gmail.com`, Password: `Darshan1#`) to log in to the app. When login is successful, it will land on the Dashboard page.
 - 登録したメールIDとパスワードを正しいユーザー名（例：ユーザー名: `huidromddev@gmail.com`、パスワード: `Darshan1#`）を入力してアプリにログインしてください。成功すると、ダッシュボード ページが表示されます。
 
-- The language of the app can be changed from the topmost right globe icon.
-- アプリの言語は右上の地球儀アイコンから変更できます。
+- The language of the app can be changed from the **"Select Language"** dropdown at the top right.
+- アプリの言語は右上の「言語を選択する」ドロップダウンから変更できます。
 
 
 
@@ -83,11 +83,11 @@ Android:
 
 <img src="images/dps_flutter_point_request.png" width="280" alt="Point Withdraw Dialog"/>
 
-- Press the **Withdraw Point** button on the Dashboard page.
-- ダッシュボード ページ に ある 「申請」ボタンを押します。
+- Press the **Withdraw points** button on the Dashboard page.
+- ダッシュボード ページにある「ポイントを引き出す」ボタンを押します。
 
-- The Point Withdraw dialog allows selecting a preset point amount or entering a custom amount.
-- ポイント引き出しダイアログでは、指定されたダイアログからポイントを選択または入力することができます。
+- In the Point Withdraw dialog, use the **−500** and **+500** buttons to set the amount, then press **Withdraw**. The amount cannot be typed in.
+- ポイント引き出しダイアログでは、「−500」「+500」ボタンでポイント数を指定し、「申請」ボタンを押します。ポイント数を直接入力することはできません。
 
 ---
 
@@ -108,9 +108,6 @@ Android:
 - Shows details of the driver profile such as name, email, furigana, family name, and first name.
 - 名前、電子メール、フリガナ、姓などのドライバーのプロフィールの詳細を表示します。
 
-- Has a button to reset the password.
-- パスワードをリセットするボタンが付いています。
-
 ---
 
 ### 5. History / Transaction Screen / 履歴・取引画面
@@ -128,20 +125,20 @@ alt="History / Transaction Screen"/>
 - Shows transaction details. Transactions can be reward/withdraw type.
 - 取引内容を表示します。取引は報酬/出金が可能です。
 
-- 🟢 **Green  arrow** indicates a reward/credit point transaction.
-- 緑色の上矢印は特典/クレジットポイント取引を示します。
+- 🟢 **Green down arrow** indicates a reward/credit point transaction.
+- 緑色の下矢印は特典/クレジットポイント取引を示します。
 
-- 🔴 **Red  arrow** indicates a withdraw/debit point transaction.
-- 赤い下矢印は出金・引き落としポイント取引を示します。
+- 🔴 **Red up arrow** indicates a withdraw/debit point transaction.
+- 赤い上矢印は出金・引き落としポイント取引を示します。
 
 **Transaction Status / トランザクションのステータス:**
 
 | Status | Color | ステータス | 色 |
 |--------|-------|-----------|-----|
 | Pending | 🟡 Yellow | 保留中 | 黄色 |
-| Accepted | 🟢 Green | 受け入れ済み | 緑色 |
-| Rejected | 🔴 Red | 拒否されました | 赤色 |
-| Modified | 🔵 Blue | 変更 | 青色 |
+| Accepted | 🟢 Green | 承認済み | 緑色 |
+| Rejected | 🔴 Red | 却下されました | 赤色 |
+| Modified | 🔵 Blue | 修正済み | 青色 |
 
 
 #### Delete Pending Withdrawal / 保留中の出金を削除
@@ -159,13 +156,13 @@ alt="History / Transaction Screen"/>
 
 
 - Change language by pressing **"Select Language"**.
-- 「言語の選択」を押すと言語を変更できます。
+- 「言語を選択する」を押すと言語を変更できます。
 
 - Log out of the app by pressing **"Logout"**. Once logged out, the app will clear login credential data.
 - 「ログアウト」を押すとアプリからログアウトできます。ログアウトすると、アプリはログイン資格情報データを消去します。
 
-- Check version and version history by pressing **"App Version 1.2.1"**.
-- 「アプリバージョン 1.2.1」を押すとバージョンとバージョン履歴が確認できます。
+- Check version and version history by pressing **"Version: 1.3.3"**.
+- 「バージョン: 1.3.3」を押すとバージョンとバージョン履歴が確認できます。
 
 #### Version History Dialog / バージョン履歴ダイアログ
 
